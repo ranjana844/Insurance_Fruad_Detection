@@ -1,0 +1,11 @@
+age,gender,region,policy_number,policy_tenure,annual_premium,num_claims,claim_amount,fraud_reported
+25,M,north,1001,5,12000,0,0,N
+45,F,south,1002,10,45000,3,200000,Y
+52,M,east,1003,3,23000,1,50000,N
+36,M,west,1004,7,30000,2,120000,N
+29,F,north,1005,2,18000,0,0,N
+48,F,east,1006,8,40000,4,350000,Y
+60,M,south,1007,12,52000,5,400000,Y
+33,F,west,1008,6,25000,1,80000,N
+41,M,north,1009,4,28000,2,100000,N
+55,F,south,1010,15,60000,6,500000,Y
